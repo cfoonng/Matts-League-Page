@@ -1,159 +1,390 @@
 {
  "allTime": [
   {
-   "managerID": "852680448239869952",
-   "team": "maxabroms",
-   "changes": 102
+   "managerID": "858815632513306624",
+   "team": "GavSmith",
+   "changes": 166
   },
   {
-   "managerID": "1265051241960964096",
-   "team": "confonger",
-   "changes": 88
+   "managerID": "741071818336657408",
+   "team": "TheExchange",
+   "changes": 163
   },
   {
-   "managerID": "1003557305339768832",
-   "team": "gjb31",
-   "changes": 82
+   "managerID": "498380207300800512",
+   "team": "alexmitrey",
+   "changes": 160
   },
   {
-   "managerID": "999465012592803840",
-   "team": "Libermaniacjr",
-   "changes": 82
+   "managerID": "845083238627147776",
+   "team": "hankhoffman",
+   "changes": 156
   },
   {
-   "managerID": "1265035377249374208",
-   "team": "Marcusablock",
-   "changes": 68
+   "managerID": "862129354753286144",
+   "team": "mattshmukler",
+   "changes": 147
   },
   {
-   "managerID": "1265769112982786048",
-   "team": "CheckNate10",
-   "changes": 60
+   "managerID": "754104967010373632",
+   "team": "mattsuey68",
+   "changes": 144
   },
   {
-   "managerID": "1264841066129932288",
-   "team": "Matt2001Martin",
-   "changes": 54
+   "managerID": "860644465365331968",
+   "team": "ZackKoehler",
+   "changes": 140
   },
   {
-   "managerID": "1127702793260810240",
-   "team": "CeceRAIDERS",
-   "changes": 41
+   "managerID": "865092832090820608",
+   "team": "Rohanshome",
+   "changes": 140
   },
   {
-   "managerID": "1265033826942337024",
-   "team": "FatherK11",
-   "changes": 40
+   "managerID": "728435098600460288",
+   "team": "mitrey4",
+   "changes": 136
   },
   {
-   "managerID": "1265959180385128448",
-   "team": "koru13",
-   "changes": 3
+   "managerID": "917615603312521216",
+   "team": "mkuryla",
+   "changes": 111
+  },
+  {
+   "managerID": "1051291222414979072",
+   "team": "GatorChomp13",
+   "changes": 100
+  },
+  {
+   "managerID": "1099114871574077440",
+   "team": "MarioNap",
+   "changes": 85
+  },
+  {
+   "managerID": "867488840972124160",
+   "team": "ctracewell",
+   "changes": 67
+  },
+  {
+   "managerID": "863437988791726080",
+   "team": "bradybohl15",
+   "changes": 32
+  },
+  {
+   "managerID": "867272353892200448",
+   "team": "jchizzy123",
+   "changes": 17
   }
  ],
  "seasons": {
-  "2025": [
+  "2022": [
    {
-    "managerID": "1003557305339768832",
-    "team": "gjb31",
-    "changes": 42
+    "managerID": "498380207300800512",
+    "team": "alexmitrey",
+    "changes": 37
    },
    {
-    "managerID": "1127702793260810240",
-    "team": "CeceRAIDERS",
-    "changes": 30
+    "managerID": "728435098600460288",
+    "team": "mitrey4",
+    "changes": 26
    },
    {
-    "managerID": "1264841066129932288",
-    "team": "Matt2001Martin",
+    "managerID": "741071818336657408",
+    "team": "TheExchange",
+    "changes": 41
+   },
+   {
+    "managerID": "754104967010373632",
+    "team": "mattsuey68",
+    "changes": 33
+   },
+   {
+    "managerID": "845083238627147776",
+    "team": "hankhoffman",
+    "changes": 29
+   },
+   {
+    "managerID": "858815632513306624",
+    "team": "GavSmith",
+    "changes": 35
+   },
+   {
+    "managerID": "860644465365331968",
+    "team": "ZackKoehler",
     "changes": 34
    },
    {
-    "managerID": "1265033826942337024",
-    "team": "FatherK11",
-    "changes": 23
+    "managerID": "862129354753286144",
+    "team": "mattshmukler",
+    "changes": 34
    },
    {
-    "managerID": "1265035377249374208",
-    "team": "Marcusablock",
-    "changes": 36
+    "managerID": "863437988791726080",
+    "team": "bradybohl15",
+    "changes": 32
    },
    {
-    "managerID": "1265051241960964096",
-    "team": "confonger",
-    "changes": 46
+    "managerID": "865092832090820608",
+    "team": "Rohanshome",
+    "changes": 48
    },
    {
-    "managerID": "1265769112982786048",
-    "team": "CheckNate10",
+    "managerID": "867272353892200448",
+    "team": "jchizzy123",
+    "changes": 17
+   },
+   {
+    "managerID": "867488840972124160",
+    "team": "ctracewell",
+    "changes": 33
+   }
+  ],
+  "2023": [
+   {
+    "managerID": "498380207300800512",
+    "team": "alexmitrey",
+    "changes": 38
+   },
+   {
+    "managerID": "728435098600460288",
+    "team": "mitrey4",
+    "changes": 33
+   },
+   {
+    "managerID": "741071818336657408",
+    "team": "TheExchange",
     "changes": 28
    },
    {
-    "managerID": "1265959180385128448",
-    "team": "koru13",
+    "managerID": "754104967010373632",
+    "team": "mattsuey68",
+    "changes": 28
+   },
+   {
+    "managerID": "845083238627147776",
+    "team": "hankhoffman",
+    "changes": 32
+   },
+   {
+    "managerID": "858815632513306624",
+    "team": "GavSmith",
+    "changes": 29
+   },
+   {
+    "managerID": "860644465365331968",
+    "team": "ZackKoehler",
+    "changes": 36
+   },
+   {
+    "managerID": "862129354753286144",
+    "team": "mattshmukler",
+    "changes": 23
+   },
+   {
+    "managerID": "863437988791726080",
+    "team": "bradybohl15",
     "changes": 0
    },
    {
-    "managerID": "852680448239869952",
-    "team": "maxabroms",
-    "changes": 51
+    "managerID": "865092832090820608",
+    "team": "Rohanshome",
+    "changes": 26
    },
    {
-    "managerID": "999465012592803840",
-    "team": "Libermaniacjr",
-    "changes": 47
+    "managerID": "867488840972124160",
+    "team": "ctracewell",
+    "changes": 34
+   },
+   {
+    "managerID": "917615603312521216",
+    "team": "mkuryla",
+    "changes": 29
+   }
+  ],
+  "2024": [
+   {
+    "managerID": "1051291222414979072",
+    "team": "GatorChomp13",
+    "changes": 32
+   },
+   {
+    "managerID": "1099114871574077440",
+    "team": "MarioNap",
+    "changes": 34
+   },
+   {
+    "managerID": "498380207300800512",
+    "team": "alexmitrey",
+    "changes": 28
+   },
+   {
+    "managerID": "728435098600460288",
+    "team": "mitrey4",
+    "changes": 29
+   },
+   {
+    "managerID": "741071818336657408",
+    "team": "TheExchange",
+    "changes": 32
+   },
+   {
+    "managerID": "754104967010373632",
+    "team": "mattsuey68",
+    "changes": 26
+   },
+   {
+    "managerID": "845083238627147776",
+    "team": "hankhoffman",
+    "changes": 31
+   },
+   {
+    "managerID": "858815632513306624",
+    "team": "GavSmith",
+    "changes": 33
+   },
+   {
+    "managerID": "860644465365331968",
+    "team": "ZackKoehler",
+    "changes": 29
+   },
+   {
+    "managerID": "862129354753286144",
+    "team": "mattshmukler",
+    "changes": 28
+   },
+   {
+    "managerID": "865092832090820608",
+    "team": "Rohanshome",
+    "changes": 23
+   },
+   {
+    "managerID": "917615603312521216",
+    "team": "mkuryla",
+    "changes": 24
+   }
+  ],
+  "2025": [
+   {
+    "managerID": "1051291222414979072",
+    "team": "GatorChomp13",
+    "changes": 42
+   },
+   {
+    "managerID": "1099114871574077440",
+    "team": "MarioNap",
+    "changes": 30
+   },
+   {
+    "managerID": "498380207300800512",
+    "team": "alexmitrey",
+    "changes": 29
+   },
+   {
+    "managerID": "728435098600460288",
+    "team": "mitrey4",
+    "changes": 25
+   },
+   {
+    "managerID": "741071818336657408",
+    "team": "TheExchange",
+    "changes": 33
+   },
+   {
+    "managerID": "754104967010373632",
+    "team": "mattsuey68",
+    "changes": 34
+   },
+   {
+    "managerID": "845083238627147776",
+    "team": "hankhoffman",
+    "changes": 40
+   },
+   {
+    "managerID": "858815632513306624",
+    "team": "GavSmith",
+    "changes": 36
+   },
+   {
+    "managerID": "860644465365331968",
+    "team": "ZackKoehler",
+    "changes": 22
+   },
+   {
+    "managerID": "862129354753286144",
+    "team": "mattshmukler",
+    "changes": 35
+   },
+   {
+    "managerID": "865092832090820608",
+    "team": "Rohanshome",
+    "changes": 23
+   },
+   {
+    "managerID": "917615603312521216",
+    "team": "mkuryla",
+    "changes": 33
    }
   ],
   "2026": [
    {
-    "managerID": "1003557305339768832",
-    "team": "gjb31",
-    "changes": 40
+    "managerID": "1051291222414979072",
+    "team": "GatorChomp13",
+    "changes": 26
    },
    {
-    "managerID": "1127702793260810240",
-    "team": "CeceRAIDERS",
-    "changes": 11
+    "managerID": "1099114871574077440",
+    "team": "MarioNap",
+    "changes": 21
    },
    {
-    "managerID": "1264841066129932288",
-    "team": "Matt2001Martin",
+    "managerID": "498380207300800512",
+    "team": "alexmitrey",
+    "changes": 28
+   },
+   {
+    "managerID": "728435098600460288",
+    "team": "mitrey4",
+    "changes": 23
+   },
+   {
+    "managerID": "741071818336657408",
+    "team": "TheExchange",
+    "changes": 29
+   },
+   {
+    "managerID": "754104967010373632",
+    "team": "mattsuey68",
+    "changes": 23
+   },
+   {
+    "managerID": "845083238627147776",
+    "team": "hankhoffman",
+    "changes": 24
+   },
+   {
+    "managerID": "858815632513306624",
+    "team": "GavSmith",
+    "changes": 33
+   },
+   {
+    "managerID": "860644465365331968",
+    "team": "ZackKoehler",
+    "changes": 19
+   },
+   {
+    "managerID": "862129354753286144",
+    "team": "mattshmukler",
+    "changes": 27
+   },
+   {
+    "managerID": "865092832090820608",
+    "team": "Rohanshome",
     "changes": 20
    },
    {
-    "managerID": "1265033826942337024",
-    "team": "FatherK11",
-    "changes": 17
-   },
-   {
-    "managerID": "1265035377249374208",
-    "team": "Marcusablock",
-    "changes": 32
-   },
-   {
-    "managerID": "1265051241960964096",
-    "team": "confonger",
-    "changes": 42
-   },
-   {
-    "managerID": "1265769112982786048",
-    "team": "CheckNate10",
-    "changes": 32
-   },
-   {
-    "managerID": "1265959180385128448",
-    "team": "koru13",
-    "changes": 3
-   },
-   {
-    "managerID": "852680448239869952",
-    "team": "maxabroms",
-    "changes": 51
-   },
-   {
-    "managerID": "999465012592803840",
-    "team": "Libermaniacjr",
-    "changes": 35
+    "managerID": "917615603312521216",
+    "team": "mkuryla",
+    "changes": 25
    }
   ]
  }

@@ -1,188 +1,464 @@
 {
  "allTime": [
   {
-   "managerID": "1265033826942337024",
-   "team": "FatherK11",
-   "ppg": 3.13,
-   "games": 26
+   "managerID": "754104967010373632",
+   "team": "mattsuey68",
+   "ppg": 6.4,
+   "games": 68
   },
   {
-   "managerID": "1265035377249374208",
-   "team": "Marcusablock",
-   "ppg": 2.79,
-   "games": 26
+   "managerID": "1099114871574077440",
+   "team": "MarioNap",
+   "ppg": 8.9,
+   "games": 40
   },
   {
-   "managerID": "1264841066129932288",
-   "team": "Matt2001Martin",
-   "ppg": -0.71,
-   "games": 26
+   "managerID": "741071818336657408",
+   "team": "TheExchange",
+   "ppg": 3.15,
+   "games": 68
   },
   {
-   "managerID": "999465012592803840",
-   "team": "Libermaniacjr",
-   "ppg": -1.54,
-   "games": 26
+   "managerID": "862129354753286144",
+   "team": "mattshmukler",
+   "ppg": 2.36,
+   "games": 68
   },
   {
-   "managerID": "1003557305339768832",
-   "team": "gjb31",
-   "ppg": -2.42,
-   "games": 26
+   "managerID": "860644465365331968",
+   "team": "ZackKoehler",
+   "ppg": 2.27,
+   "games": 68
   },
   {
-   "managerID": "1265051241960964096",
-   "team": "confonger",
-   "ppg": -3.87,
-   "games": 26
+   "managerID": "917615603312521216",
+   "team": "mkuryla",
+   "ppg": 1.71,
+   "games": 54
   },
   {
-   "managerID": "1265959180385128448",
-   "team": "koru13",
-   "ppg": -4.72,
-   "games": 26
+   "managerID": "867488840972124160",
+   "team": "ctracewell",
+   "ppg": 2.91,
+   "games": 28
   },
   {
-   "managerID": "1265769112982786048",
-   "team": "CheckNate10",
-   "ppg": -8.89,
-   "games": 26
+   "managerID": "863437988791726080",
+   "team": "bradybohl15",
+   "ppg": 2.06,
+   "games": 28
   },
   {
-   "managerID": "1127702793260810240",
-   "team": "CeceRAIDERS",
-   "ppg": -9.76,
-   "games": 26
+   "managerID": "498380207300800512",
+   "team": "alexmitrey",
+   "ppg": 0.67,
+   "games": 68
   },
   {
-   "managerID": "852680448239869952",
-   "team": "maxabroms",
-   "ppg": -14.7,
-   "games": 26
+   "managerID": "1051291222414979072",
+   "team": "GatorChomp13",
+   "ppg": 1.13,
+   "games": 40
+  },
+  {
+   "managerID": "845083238627147776",
+   "team": "hankhoffman",
+   "ppg": 0.48,
+   "games": 68
+  },
+  {
+   "managerID": "858815632513306624",
+   "team": "GavSmith",
+   "ppg": 0.37,
+   "games": 68
+  },
+  {
+   "managerID": "728435098600460288",
+   "team": "mitrey4",
+   "ppg": 0.36,
+   "games": 68
+  },
+  {
+   "managerID": "865092832090820608",
+   "team": "Rohanshome",
+   "ppg": -1.21,
+   "games": 68
+  },
+  {
+   "managerID": "867272353892200448",
+   "team": "jchizzy123",
+   "ppg": -9.84,
+   "games": 14
   }
  ],
  "seasons": {
+  "2022": [
+   {
+    "managerID": "860644465365331968",
+    "team": "ZackKoehler",
+    "ppg": 5.18,
+    "games": 14
+   },
+   {
+    "managerID": "867488840972124160",
+    "team": "ctracewell",
+    "ppg": 3.26,
+    "games": 14
+   },
+   {
+    "managerID": "754104967010373632",
+    "team": "mattsuey68",
+    "ppg": 1.63,
+    "games": 14
+   },
+   {
+    "managerID": "858815632513306624",
+    "team": "GavSmith",
+    "ppg": -1.35,
+    "games": 14
+   },
+   {
+    "managerID": "863437988791726080",
+    "team": "bradybohl15",
+    "ppg": -5.75,
+    "games": 14
+   },
+   {
+    "managerID": "741071818336657408",
+    "team": "TheExchange",
+    "ppg": -8.0,
+    "games": 14
+   },
+   {
+    "managerID": "845083238627147776",
+    "team": "hankhoffman",
+    "ppg": -9.22,
+    "games": 14
+   },
+   {
+    "managerID": "728435098600460288",
+    "team": "mitrey4",
+    "ppg": -9.27,
+    "games": 14
+   },
+   {
+    "managerID": "865092832090820608",
+    "team": "Rohanshome",
+    "ppg": -9.52,
+    "games": 14
+   },
+   {
+    "managerID": "867272353892200448",
+    "team": "jchizzy123",
+    "ppg": -9.84,
+    "games": 14
+   },
+   {
+    "managerID": "862129354753286144",
+    "team": "mattshmukler",
+    "ppg": -10.56,
+    "games": 14
+   },
+   {
+    "managerID": "498380207300800512",
+    "team": "alexmitrey",
+    "ppg": -10.98,
+    "games": 14
+   }
+  ],
+  "2023": [
+   {
+    "managerID": "754104967010373632",
+    "team": "mattsuey68",
+    "ppg": 10.85,
+    "games": 14
+   },
+   {
+    "managerID": "862129354753286144",
+    "team": "mattshmukler",
+    "ppg": 10.5,
+    "games": 14
+   },
+   {
+    "managerID": "863437988791726080",
+    "team": "bradybohl15",
+    "ppg": 9.86,
+    "games": 14
+   },
+   {
+    "managerID": "858815632513306624",
+    "team": "GavSmith",
+    "ppg": 7.62,
+    "games": 14
+   },
+   {
+    "managerID": "741071818336657408",
+    "team": "TheExchange",
+    "ppg": 5.11,
+    "games": 14
+   },
+   {
+    "managerID": "728435098600460288",
+    "team": "mitrey4",
+    "ppg": 4.75,
+    "games": 14
+   },
+   {
+    "managerID": "917615603312521216",
+    "team": "mkuryla",
+    "ppg": 3.9,
+    "games": 14
+   },
+   {
+    "managerID": "845083238627147776",
+    "team": "hankhoffman",
+    "ppg": 3.05,
+    "games": 14
+   },
+   {
+    "managerID": "867488840972124160",
+    "team": "ctracewell",
+    "ppg": 2.56,
+    "games": 14
+   },
+   {
+    "managerID": "860644465365331968",
+    "team": "ZackKoehler",
+    "ppg": -0.91,
+    "games": 14
+   },
+   {
+    "managerID": "865092832090820608",
+    "team": "Rohanshome",
+    "ppg": -2.39,
+    "games": 14
+   },
+   {
+    "managerID": "498380207300800512",
+    "team": "alexmitrey",
+    "ppg": -2.57,
+    "games": 14
+   }
+  ],
+  "2024": [
+   {
+    "managerID": "741071818336657408",
+    "team": "TheExchange",
+    "ppg": 14.72,
+    "games": 14
+   },
+   {
+    "managerID": "498380207300800512",
+    "team": "alexmitrey",
+    "ppg": 14.63,
+    "games": 14
+   },
+   {
+    "managerID": "862129354753286144",
+    "team": "mattshmukler",
+    "ppg": 10.44,
+    "games": 14
+   },
+   {
+    "managerID": "1099114871574077440",
+    "team": "MarioNap",
+    "ppg": 8.14,
+    "games": 14
+   },
+   {
+    "managerID": "858815632513306624",
+    "team": "GavSmith",
+    "ppg": 7.1,
+    "games": 14
+   },
+   {
+    "managerID": "754104967010373632",
+    "team": "mattsuey68",
+    "ppg": 5.44,
+    "games": 14
+   },
+   {
+    "managerID": "1051291222414979072",
+    "team": "GatorChomp13",
+    "ppg": 3.76,
+    "games": 14
+   },
+   {
+    "managerID": "728435098600460288",
+    "team": "mitrey4",
+    "ppg": 2.39,
+    "games": 14
+   },
+   {
+    "managerID": "845083238627147776",
+    "team": "hankhoffman",
+    "ppg": 0.67,
+    "games": 14
+   },
+   {
+    "managerID": "917615603312521216",
+    "team": "mkuryla",
+    "ppg": 0.57,
+    "games": 14
+   },
+   {
+    "managerID": "860644465365331968",
+    "team": "ZackKoehler",
+    "ppg": -1.18,
+    "games": 14
+   },
+   {
+    "managerID": "865092832090820608",
+    "team": "Rohanshome",
+    "ppg": -3.53,
+    "games": 14
+   }
+  ],
   "2025": [
    {
-    "managerID": "1265051241960964096",
-    "team": "confonger",
-    "ppg": -1.64,
+    "managerID": "1099114871574077440",
+    "team": "MarioNap",
+    "ppg": 9.16,
     "games": 14
    },
    {
-    "managerID": "1265033826942337024",
-    "team": "FatherK11",
-    "ppg": -3.39,
+    "managerID": "860644465365331968",
+    "team": "ZackKoehler",
+    "ppg": 3.16,
     "games": 14
    },
    {
-    "managerID": "1265035377249374208",
-    "team": "Marcusablock",
-    "ppg": -4.38,
+    "managerID": "865092832090820608",
+    "team": "Rohanshome",
+    "ppg": 0.93,
     "games": 14
    },
    {
-    "managerID": "1265959180385128448",
-    "team": "koru13",
-    "ppg": -6.59,
+    "managerID": "728435098600460288",
+    "team": "mitrey4",
+    "ppg": 0.72,
     "games": 14
    },
    {
-    "managerID": "1264841066129932288",
-    "team": "Matt2001Martin",
-    "ppg": -6.98,
+    "managerID": "741071818336657408",
+    "team": "TheExchange",
+    "ppg": 0.07,
     "games": 14
    },
    {
-    "managerID": "1265769112982786048",
-    "team": "CheckNate10",
-    "ppg": -8.36,
+    "managerID": "917615603312521216",
+    "team": "mkuryla",
+    "ppg": -0.15,
     "games": 14
    },
    {
-    "managerID": "999465012592803840",
-    "team": "Libermaniacjr",
-    "ppg": -8.42,
+    "managerID": "1051291222414979072",
+    "team": "GatorChomp13",
+    "ppg": -0.97,
     "games": 14
    },
    {
-    "managerID": "1003557305339768832",
-    "team": "gjb31",
-    "ppg": -12.9,
+    "managerID": "498380207300800512",
+    "team": "alexmitrey",
+    "ppg": -1.22,
     "games": 14
    },
    {
-    "managerID": "852680448239869952",
-    "team": "maxabroms",
-    "ppg": -17.3,
+    "managerID": "754104967010373632",
+    "team": "mattsuey68",
+    "ppg": -3.67,
     "games": 14
    },
    {
-    "managerID": "1127702793260810240",
-    "team": "CeceRAIDERS",
-    "ppg": -17.75,
+    "managerID": "845083238627147776",
+    "team": "hankhoffman",
+    "ppg": -4.66,
+    "games": 14
+   },
+   {
+    "managerID": "862129354753286144",
+    "team": "mattshmukler",
+    "ppg": -4.77,
+    "games": 14
+   },
+   {
+    "managerID": "858815632513306624",
+    "team": "GavSmith",
+    "ppg": -7.15,
     "games": 14
    }
   ],
   "2026": [
    {
-    "managerID": "1265035377249374208",
-    "team": "Marcusablock",
-    "ppg": 11.16,
+    "managerID": "754104967010373632",
+    "team": "mattsuey68",
+    "ppg": 19.68,
     "games": 12
    },
    {
-    "managerID": "1265033826942337024",
-    "team": "FatherK11",
-    "ppg": 10.72,
+    "managerID": "845083238627147776",
+    "team": "hankhoffman",
+    "ppg": 14.57,
     "games": 12
    },
    {
-    "managerID": "1003557305339768832",
-    "team": "gjb31",
-    "ppg": 9.81,
+    "managerID": "865092832090820608",
+    "team": "Rohanshome",
+    "ppg": 10.05,
     "games": 12
    },
    {
-    "managerID": "1264841066129932288",
-    "team": "Matt2001Martin",
-    "ppg": 6.6,
+    "managerID": "1099114871574077440",
+    "team": "MarioNap",
+    "ppg": 9.48,
     "games": 12
    },
    {
-    "managerID": "999465012592803840",
-    "team": "Libermaniacjr",
-    "ppg": 6.48,
+    "managerID": "862129354753286144",
+    "team": "mattshmukler",
+    "ppg": 6.82,
     "games": 12
    },
    {
-    "managerID": "1127702793260810240",
-    "team": "CeceRAIDERS",
-    "ppg": -0.44,
+    "managerID": "860644465365331968",
+    "team": "ZackKoehler",
+    "ppg": 5.57,
     "games": 12
    },
    {
-    "managerID": "1265959180385128448",
-    "team": "koru13",
-    "ppg": -2.54,
+    "managerID": "741071818336657408",
+    "team": "TheExchange",
+    "ppg": 3.97,
     "games": 12
    },
    {
-    "managerID": "1265051241960964096",
-    "team": "confonger",
-    "ppg": -6.46,
+    "managerID": "498380207300800512",
+    "team": "alexmitrey",
+    "ppg": 3.96,
     "games": 12
    },
    {
-    "managerID": "1265769112982786048",
-    "team": "CheckNate10",
-    "ppg": -9.5,
+    "managerID": "728435098600460288",
+    "team": "mitrey4",
+    "ppg": 3.68,
     "games": 12
    },
    {
-    "managerID": "852680448239869952",
-    "team": "maxabroms",
-    "ppg": -11.66,
+    "managerID": "917615603312521216",
+    "team": "mkuryla",
+    "ppg": 2.68,
+    "games": 12
+   },
+   {
+    "managerID": "1051291222414979072",
+    "team": "GatorChomp13",
+    "ppg": 0.5,
+    "games": 12
+   },
+   {
+    "managerID": "858815632513306624",
+    "team": "GavSmith",
+    "ppg": -5.19,
     "games": 12
    }
   ]

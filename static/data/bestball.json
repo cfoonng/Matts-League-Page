@@ -1,279 +1,690 @@
 {
  "allTime": [
   {
-   "managerID": "1003557305339768832",
-   "team": "gjb31",
+   "managerID": "860644465365331968",
+   "team": "ZackKoehler",
    "rank": 1,
-   "record": "17-9",
-   "actualRecord": "17-9",
-   "actualRank": 3,
-   "change": 2
-  },
-  {
-   "managerID": "1265769112982786048",
-   "team": "CheckNate10",
-   "rank": 2,
-   "record": "16-10",
-   "actualRecord": "15-11",
-   "actualRank": 5,
-   "change": 3
-  },
-  {
-   "managerID": "1265035377249374208",
-   "team": "Marcusablock",
-   "rank": 3,
-   "record": "15-11",
-   "actualRecord": "20-6",
+   "record": "48-20",
+   "actualRecord": "49-19",
    "actualRank": 1,
-   "change": -2
+   "change": 0
   },
   {
-   "managerID": "999465012592803840",
-   "team": "Libermaniacjr",
+   "managerID": "754104967010373632",
+   "team": "mattsuey68",
+   "rank": 2,
+   "record": "45-23",
+   "actualRecord": "47-21",
+   "actualRank": 2,
+   "change": 0
+  },
+  {
+   "managerID": "498380207300800512",
+   "team": "alexmitrey",
+   "rank": 3,
+   "record": "44-24",
+   "actualRecord": "44-24",
+   "actualRank": 3,
+   "change": 0
+  },
+  {
+   "managerID": "858815632513306624",
+   "team": "GavSmith",
    "rank": 4,
-   "record": "15-11",
-   "actualRecord": "16-10",
+   "record": "43-25",
+   "actualRecord": "42-26",
    "actualRank": 4,
    "change": 0
   },
   {
-   "managerID": "1264841066129932288",
-   "team": "Matt2001Martin",
+   "managerID": "741071818336657408",
+   "team": "TheExchange",
    "rank": 5,
-   "record": "15-11",
-   "actualRecord": "15-11",
-   "actualRank": 6,
-   "change": 1
+   "record": "41-27",
+   "actualRecord": "41-27",
+   "actualRank": 5,
+   "change": 0
   },
   {
-   "managerID": "1265033826942337024",
-   "team": "FatherK11",
+   "managerID": "862129354753286144",
+   "team": "mattshmukler",
    "rank": 6,
-   "record": "14-12",
-   "actualRecord": "17-9",
-   "actualRank": 2,
-   "change": -4
+   "record": "33-35",
+   "actualRecord": "35-33",
+   "actualRank": 6,
+   "change": 0
   },
   {
-   "managerID": "1265959180385128448",
-   "team": "koru13",
+   "managerID": "845083238627147776",
+   "team": "hankhoffman",
    "rank": 7,
-   "record": "14-12",
-   "actualRecord": "6-20",
-   "actualRank": 10,
-   "change": 3
-  },
-  {
-   "managerID": "1265051241960964096",
-   "team": "confonger",
-   "rank": 8,
-   "record": "10-16",
-   "actualRecord": "9-17",
+   "record": "29-39",
+   "actualRecord": "28-40",
    "actualRank": 7,
-   "change": -1
+   "change": 0
   },
   {
-   "managerID": "852680448239869952",
-   "team": "maxabroms",
+   "managerID": "865092832090820608",
+   "team": "Rohanshome",
+   "rank": 8,
+   "record": "24-44",
+   "actualRecord": "16-52",
+   "actualRank": 10,
+   "change": 2
+  },
+  {
+   "managerID": "728435098600460288",
+   "team": "mitrey4",
    "rank": 9,
-   "record": "8-18",
-   "actualRecord": "8-18",
+   "record": "23-45",
+   "actualRecord": "28-40",
    "actualRank": 8,
    "change": -1
   },
   {
-   "managerID": "1127702793260810240",
-   "team": "CeceRAIDERS",
+   "managerID": "863437988791726080",
+   "team": "bradybohl15",
    "rank": 10,
-   "record": "6-20",
-   "actualRecord": "7-19",
+   "record": "17-11",
+   "actualRecord": "19-9",
    "actualRank": 9,
    "change": -1
+  },
+  {
+   "managerID": "867488840972124160",
+   "team": "ctracewell",
+   "rank": 11,
+   "record": "16-12",
+   "actualRecord": "16-12",
+   "actualRank": 11,
+   "change": 0
+  },
+  {
+   "managerID": "917615603312521216",
+   "team": "mkuryla",
+   "rank": 12,
+   "record": "14-40",
+   "actualRecord": "14-40",
+   "actualRank": 12,
+   "change": 0
+  },
+  {
+   "managerID": "1099114871574077440",
+   "team": "MarioNap",
+   "rank": 13,
+   "record": "13-27",
+   "actualRecord": "14-26",
+   "actualRank": 13,
+   "change": 0
+  },
+  {
+   "managerID": "1051291222414979072",
+   "team": "GatorChomp13",
+   "rank": 14,
+   "record": "11-29",
+   "actualRecord": "9-31",
+   "actualRank": 14,
+   "change": 0
+  },
+  {
+   "managerID": "867272353892200448",
+   "team": "jchizzy123",
+   "rank": 15,
+   "record": "7-7",
+   "actualRecord": "6-8",
+   "actualRank": 15,
+   "change": 0
   }
  ],
  "seasons": {
-  "2025": [
+  "2022": [
    {
-    "managerID": "1265769112982786048",
-    "team": "CheckNate10",
+    "managerID": "860644465365331968",
+    "team": "ZackKoehler",
     "rank": 1,
-    "record": "10-4",
-    "actualRecord": "9-5",
-    "actualRank": 2,
-    "change": 1
-   },
-   {
-    "managerID": "1265035377249374208",
-    "team": "Marcusablock",
-    "rank": 2,
-    "record": "9-5",
+    "record": "13-1",
     "actualRecord": "11-3",
     "actualRank": 1,
-    "change": -1
+    "change": 0
    },
    {
-    "managerID": "1003557305339768832",
-    "team": "gjb31",
+    "managerID": "858815632513306624",
+    "team": "GavSmith",
+    "rank": 2,
+    "record": "12-2",
+    "actualRecord": "11-3",
+    "actualRank": 2,
+    "change": 0
+   },
+   {
+    "managerID": "863437988791726080",
+    "team": "bradybohl15",
     "rank": 3,
     "record": "9-5",
-    "actualRecord": "7-7",
-    "actualRank": 5,
-    "change": 2
+    "actualRecord": "10-4",
+    "actualRank": 3,
+    "change": 0
    },
    {
-    "managerID": "1265051241960964096",
-    "team": "confonger",
+    "managerID": "867488840972124160",
+    "team": "ctracewell",
     "rank": 4,
     "record": "8-6",
-    "actualRecord": "6-8",
-    "actualRank": 7,
-    "change": 3
+    "actualRecord": "9-5",
+    "actualRank": 4,
+    "change": 0
    },
    {
-    "managerID": "999465012592803840",
-    "team": "Libermaniacjr",
+    "managerID": "845083238627147776",
+    "team": "hankhoffman",
     "rank": 5,
     "record": "8-6",
     "actualRecord": "7-7",
-    "actualRank": 4,
-    "change": -1
+    "actualRank": 6,
+    "change": 1
    },
    {
-    "managerID": "1265033826942337024",
-    "team": "FatherK11",
+    "managerID": "867272353892200448",
+    "team": "jchizzy123",
     "rank": 6,
+    "record": "7-7",
+    "actualRecord": "6-8",
+    "actualRank": 7,
+    "change": 1
+   },
+   {
+    "managerID": "498380207300800512",
+    "team": "alexmitrey",
+    "rank": 7,
+    "record": "7-7",
+    "actualRecord": "5-9",
+    "actualRank": 8,
+    "change": 1
+   },
+   {
+    "managerID": "728435098600460288",
+    "team": "mitrey4",
+    "rank": 8,
     "record": "6-8",
-    "actualRecord": "9-5",
-    "actualRank": 3,
+    "actualRecord": "8-6",
+    "actualRank": 5,
     "change": -3
    },
    {
-    "managerID": "1265959180385128448",
-    "team": "koru13",
-    "rank": 7,
-    "record": "6-8",
-    "actualRecord": "4-10",
-    "actualRank": 10,
-    "change": 3
+    "managerID": "741071818336657408",
+    "team": "TheExchange",
+    "rank": 9,
+    "record": "4-10",
+    "actualRecord": "5-9",
+    "actualRank": 9,
+    "change": 0
    },
    {
-    "managerID": "1264841066129932288",
-    "team": "Matt2001Martin",
+    "managerID": "754104967010373632",
+    "team": "mattsuey68",
+    "rank": 10,
+    "record": "4-10",
+    "actualRecord": "5-9",
+    "actualRank": 11,
+    "change": 1
+   },
+   {
+    "managerID": "862129354753286144",
+    "team": "mattshmukler",
+    "rank": 11,
+    "record": "3-11",
+    "actualRecord": "5-9",
+    "actualRank": 10,
+    "change": -1
+   },
+   {
+    "managerID": "865092832090820608",
+    "team": "Rohanshome",
+    "rank": 12,
+    "record": "3-11",
+    "actualRecord": "2-12",
+    "actualRank": 12,
+    "change": 0
+   }
+  ],
+  "2023": [
+   {
+    "managerID": "728435098600460288",
+    "team": "mitrey4",
+    "rank": 1,
+    "record": "10-4",
+    "actualRecord": "8-6",
+    "actualRank": 6,
+    "change": 5
+   },
+   {
+    "managerID": "860644465365331968",
+    "team": "ZackKoehler",
+    "rank": 2,
+    "record": "10-4",
+    "actualRecord": "9-5",
+    "actualRank": 3,
+    "change": 1
+   },
+   {
+    "managerID": "754104967010373632",
+    "team": "mattsuey68",
+    "rank": 3,
+    "record": "10-4",
+    "actualRecord": "11-3",
+    "actualRank": 1,
+    "change": -2
+   },
+   {
+    "managerID": "741071818336657408",
+    "team": "TheExchange",
+    "rank": 4,
+    "record": "8-6",
+    "actualRecord": "8-6",
+    "actualRank": 5,
+    "change": 1
+   },
+   {
+    "managerID": "858815632513306624",
+    "team": "GavSmith",
+    "rank": 5,
+    "record": "8-6",
+    "actualRecord": "10-4",
+    "actualRank": 2,
+    "change": -3
+   },
+   {
+    "managerID": "863437988791726080",
+    "team": "bradybohl15",
+    "rank": 6,
+    "record": "8-6",
+    "actualRecord": "9-5",
+    "actualRank": 4,
+    "change": -2
+   },
+   {
+    "managerID": "845083238627147776",
+    "team": "hankhoffman",
+    "rank": 7,
+    "record": "8-6",
+    "actualRecord": "8-6",
+    "actualRank": 7,
+    "change": 0
+   },
+   {
+    "managerID": "867488840972124160",
+    "team": "ctracewell",
     "rank": 8,
+    "record": "8-6",
+    "actualRecord": "7-7",
+    "actualRank": 9,
+    "change": 1
+   },
+   {
+    "managerID": "498380207300800512",
+    "team": "alexmitrey",
+    "rank": 9,
     "record": "6-8",
+    "actualRecord": "7-7",
+    "actualRank": 8,
+    "change": -1
+   },
+   {
+    "managerID": "917615603312521216",
+    "team": "mkuryla",
+    "rank": 10,
+    "record": "4-10",
+    "actualRecord": "4-10",
+    "actualRank": 10,
+    "change": 0
+   },
+   {
+    "managerID": "862129354753286144",
+    "team": "mattshmukler",
+    "rank": 11,
+    "record": "3-11",
+    "actualRecord": "2-12",
+    "actualRank": 11,
+    "change": 0
+   },
+   {
+    "managerID": "865092832090820608",
+    "team": "Rohanshome",
+    "rank": 12,
+    "record": "1-13",
+    "actualRecord": "1-13",
+    "actualRank": 12,
+    "change": 0
+   }
+  ],
+  "2024": [
+   {
+    "managerID": "741071818336657408",
+    "team": "TheExchange",
+    "rank": 1,
+    "record": "13-1",
+    "actualRecord": "13-1",
+    "actualRank": 1,
+    "change": 0
+   },
+   {
+    "managerID": "860644465365331968",
+    "team": "ZackKoehler",
+    "rank": 2,
+    "record": "12-2",
+    "actualRecord": "11-3",
+    "actualRank": 3,
+    "change": 1
+   },
+   {
+    "managerID": "498380207300800512",
+    "team": "alexmitrey",
+    "rank": 3,
+    "record": "10-4",
+    "actualRecord": "11-3",
+    "actualRank": 2,
+    "change": -1
+   },
+   {
+    "managerID": "754104967010373632",
+    "team": "mattsuey68",
+    "rank": 4,
+    "record": "9-5",
+    "actualRecord": "9-5",
+    "actualRank": 6,
+    "change": 2
+   },
+   {
+    "managerID": "858815632513306624",
+    "team": "GavSmith",
+    "rank": 5,
+    "record": "9-5",
+    "actualRecord": "10-4",
+    "actualRank": 5,
+    "change": 0
+   },
+   {
+    "managerID": "862129354753286144",
+    "team": "mattshmukler",
+    "rank": 6,
+    "record": "9-5",
+    "actualRecord": "10-4",
+    "actualRank": 4,
+    "change": -2
+   },
+   {
+    "managerID": "1051291222414979072",
+    "team": "GatorChomp13",
+    "rank": 7,
+    "record": "7-7",
     "actualRecord": "6-8",
+    "actualRank": 7,
+    "change": 0
+   },
+   {
+    "managerID": "865092832090820608",
+    "team": "Rohanshome",
+    "rank": 8,
+    "record": "5-9",
+    "actualRecord": "4-10",
     "actualRank": 8,
     "change": 0
    },
    {
-    "managerID": "852680448239869952",
-    "team": "maxabroms",
+    "managerID": "845083238627147776",
+    "team": "hankhoffman",
     "rank": 9,
-    "record": "5-9",
-    "actualRecord": "7-7",
-    "actualRank": 6,
+    "record": "4-10",
+    "actualRecord": "3-11",
+    "actualRank": 9,
+    "change": 0
+   },
+   {
+    "managerID": "728435098600460288",
+    "team": "mitrey4",
+    "rank": 10,
+    "record": "3-11",
+    "actualRecord": "3-11",
+    "actualRank": 10,
+    "change": 0
+   },
+   {
+    "managerID": "1099114871574077440",
+    "team": "MarioNap",
+    "rank": 11,
+    "record": "3-11",
+    "actualRecord": "3-11",
+    "actualRank": 11,
+    "change": 0
+   },
+   {
+    "managerID": "917615603312521216",
+    "team": "mkuryla",
+    "rank": 12,
+    "record": "0-14",
+    "actualRecord": "1-13",
+    "actualRank": 12,
+    "change": 0
+   }
+  ],
+  "2025": [
+   {
+    "managerID": "754104967010373632",
+    "team": "mattsuey68",
+    "rank": 1,
+    "record": "11-3",
+    "actualRecord": "11-3",
+    "actualRank": 3,
+    "change": 2
+   },
+   {
+    "managerID": "498380207300800512",
+    "team": "alexmitrey",
+    "rank": 2,
+    "record": "11-3",
+    "actualRecord": "11-3",
+    "actualRank": 2,
+    "change": 0
+   },
+   {
+    "managerID": "862129354753286144",
+    "team": "mattshmukler",
+    "rank": 3,
+    "record": "10-4",
+    "actualRecord": "9-5",
+    "actualRank": 4,
+    "change": 1
+   },
+   {
+    "managerID": "860644465365331968",
+    "team": "ZackKoehler",
+    "rank": 4,
+    "record": "10-4",
+    "actualRecord": "12-2",
+    "actualRank": 1,
     "change": -3
    },
    {
-    "managerID": "1127702793260810240",
-    "team": "CeceRAIDERS",
-    "rank": 10,
-    "record": "3-11",
-    "actualRecord": "4-10",
+    "managerID": "741071818336657408",
+    "team": "TheExchange",
+    "rank": 5,
+    "record": "9-5",
+    "actualRecord": "8-6",
+    "actualRank": 5,
+    "change": 0
+   },
+   {
+    "managerID": "865092832090820608",
+    "team": "Rohanshome",
+    "rank": 6,
+    "record": "7-7",
+    "actualRecord": "5-9",
     "actualRank": 9,
+    "change": 3
+   },
+   {
+    "managerID": "858815632513306624",
+    "team": "GavSmith",
+    "rank": 7,
+    "record": "7-7",
+    "actualRecord": "7-7",
+    "actualRank": 6,
     "change": -1
+   },
+   {
+    "managerID": "1099114871574077440",
+    "team": "MarioNap",
+    "rank": 8,
+    "record": "6-8",
+    "actualRecord": "6-8",
+    "actualRank": 7,
+    "change": -1
+   },
+   {
+    "managerID": "917615603312521216",
+    "team": "mkuryla",
+    "rank": 9,
+    "record": "6-8",
+    "actualRecord": "5-9",
+    "actualRank": 10,
+    "change": 1
+   },
+   {
+    "managerID": "728435098600460288",
+    "team": "mitrey4",
+    "rank": 10,
+    "record": "4-10",
+    "actualRecord": "6-8",
+    "actualRank": 8,
+    "change": -2
+   },
+   {
+    "managerID": "845083238627147776",
+    "team": "hankhoffman",
+    "rank": 11,
+    "record": "3-11",
+    "actualRecord": "3-11",
+    "actualRank": 11,
+    "change": 0
+   },
+   {
+    "managerID": "1051291222414979072",
+    "team": "GatorChomp13",
+    "rank": 12,
+    "record": "0-14",
+    "actualRecord": "1-13",
+    "actualRank": 12,
+    "change": 0
    }
   ],
   "2026": [
    {
-    "managerID": "1264841066129932288",
-    "team": "Matt2001Martin",
+    "managerID": "754104967010373632",
+    "team": "mattsuey68",
     "rank": 1,
-    "record": "9-3",
-    "actualRecord": "9-3",
-    "actualRank": 4,
-    "change": 3
+    "record": "11-1",
+    "actualRecord": "11-1",
+    "actualRank": 1,
+    "change": 0
    },
    {
-    "managerID": "1265033826942337024",
-    "team": "FatherK11",
+    "managerID": "498380207300800512",
+    "team": "alexmitrey",
     "rank": 2,
-    "record": "8-4",
-    "actualRecord": "8-4",
-    "actualRank": 5,
-    "change": 3
+    "record": "10-2",
+    "actualRecord": "10-2",
+    "actualRank": 2,
+    "change": 0
    },
    {
-    "managerID": "1003557305339768832",
-    "team": "gjb31",
+    "managerID": "862129354753286144",
+    "team": "mattshmukler",
     "rank": 3,
     "record": "8-4",
-    "actualRecord": "10-2",
-    "actualRank": 1,
-    "change": -2
+    "actualRecord": "9-3",
+    "actualRank": 3,
+    "change": 0
    },
    {
-    "managerID": "1265959180385128448",
-    "team": "koru13",
+    "managerID": "865092832090820608",
+    "team": "Rohanshome",
     "rank": 4,
     "record": "8-4",
-    "actualRecord": "2-10",
+    "actualRecord": "4-8",
     "actualRank": 9,
     "change": 5
    },
    {
-    "managerID": "999465012592803840",
-    "team": "Libermaniacjr",
+    "managerID": "741071818336657408",
+    "team": "TheExchange",
     "rank": 5,
     "record": "7-5",
-    "actualRecord": "9-3",
-    "actualRank": 3,
-    "change": -2
-   },
-   {
-    "managerID": "1265035377249374208",
-    "team": "Marcusablock",
-    "rank": 6,
-    "record": "6-6",
-    "actualRecord": "9-3",
-    "actualRank": 2,
-    "change": -4
-   },
-   {
-    "managerID": "1265769112982786048",
-    "team": "CheckNate10",
-    "rank": 7,
-    "record": "6-6",
-    "actualRecord": "6-6",
-    "actualRank": 6,
+    "actualRecord": "7-5",
+    "actualRank": 4,
     "change": -1
    },
    {
-    "managerID": "1127702793260810240",
-    "team": "CeceRAIDERS",
+    "managerID": "858815632513306624",
+    "team": "GavSmith",
+    "rank": 6,
+    "record": "7-5",
+    "actualRecord": "4-8",
+    "actualRank": 10,
+    "change": 4
+   },
+   {
+    "managerID": "845083238627147776",
+    "team": "hankhoffman",
+    "rank": 7,
+    "record": "6-6",
+    "actualRecord": "7-5",
+    "actualRank": 5,
+    "change": -2
+   },
+   {
+    "managerID": "917615603312521216",
+    "team": "mkuryla",
     "rank": 8,
-    "record": "3-9",
-    "actualRecord": "3-9",
+    "record": "4-8",
+    "actualRecord": "4-8",
     "actualRank": 8,
     "change": 0
    },
    {
-    "managerID": "852680448239869952",
-    "team": "maxabroms",
+    "managerID": "1099114871574077440",
+    "team": "MarioNap",
     "rank": 9,
-    "record": "3-9",
-    "actualRecord": "1-11",
-    "actualRank": 10,
-    "change": 1
+    "record": "4-8",
+    "actualRecord": "5-7",
+    "actualRank": 7,
+    "change": -2
    },
    {
-    "managerID": "1265051241960964096",
-    "team": "confonger",
+    "managerID": "1051291222414979072",
+    "team": "GatorChomp13",
     "rank": 10,
-    "record": "2-10",
+    "record": "4-8",
+    "actualRecord": "2-10",
+    "actualRank": 12,
+    "change": 2
+   },
+   {
+    "managerID": "860644465365331968",
+    "team": "ZackKoehler",
+    "rank": 11,
+    "record": "3-9",
+    "actualRecord": "6-6",
+    "actualRank": 6,
+    "change": -5
+   },
+   {
+    "managerID": "728435098600460288",
+    "team": "mitrey4",
+    "rank": 12,
+    "record": "0-12",
     "actualRecord": "3-9",
-    "actualRank": 7,
-    "change": -3
+    "actualRank": 11,
+    "change": -1
    }
   ]
  }
