@@ -3,10 +3,21 @@
   	import DataTable, { Head, Body, Row, Cell } from '@smui/data-table';
 	import { Icon } from '@smui/icon-button';
 	import RosterRow from "./RosterRow.svelte"
+	import { renderManagerNames } from '$lib/utils/helperFunctions/universalFunctions';
 	
 	export let roster, leagueTeamManagers, startersAndReserve, players, rosterPositions, division, expanded;
 
 	$: team = leagueTeamManagers.teamManagersMap[leagueTeamManagers.currentSeason][roster.roster_id].team;
+
+	// Sleeper username(s) of the manager(s), shown under the team name
+	const managerNamesFor = (rosterID) => {
+		try {
+			return renderManagerNames(leagueTeamManagers, rosterID);
+		} catch(e) {
+			return '';
+		}
+	};
+	$: managerNames = managerNamesFor(roster.roster_id);
 
 	let i = 0;
 
@@ -204,6 +215,15 @@
 		text-align: center;
 	}
 
+	.managerName {
+		display: block;
+		font-size: 0.55em;
+		font-weight: 400;
+		font-style: italic;
+		opacity: 0.75;
+		margin-top: 2px;
+	}
+
 	@media (max-width: 500px) {
 		.team {
 			font-size: 0.9em;
@@ -266,6 +286,9 @@
 					<h3 onclick={() => gotoManager({leagueTeamManagers, rosterID: roster.roster_id})}>
 						<img alt="team avatar" class="teamAvatar" src="{team ? team.avatar : 'https://sleepercdn.com/images/v2/icons/player_default.webp'}" />
 						{team?.name ? team.name : 'No Manager'}
+						{#if managerNames && managerNames != team?.name}
+							<span class="managerName">{managerNames}</span>
+						{/if}
 					</h3>
 
 					<div class="record">
