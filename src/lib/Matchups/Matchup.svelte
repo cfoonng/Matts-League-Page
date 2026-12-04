@@ -1,6 +1,6 @@
 <script>
     import {round} from '$lib/utils/helper'
-	import { getTeamFromTeamManagers } from '$lib/utils/helperFunctions/universalFunctions';
+	import { getTeamFromTeamManagers, renderManagerNames } from '$lib/utils/helperFunctions/universalFunctions';
 
     export let matchup, players, active, ix, displayWeek, expandOverride=false, matchupWeek, leagueTeamManagers, year;
 
@@ -14,11 +14,24 @@
 
     let winning = "home";
 
+    // Sleeper username(s) of each team's manager(s), shown under the team names
+    let homeManagers = '';
+    let awayManagers = '';
+    const managerNamesFor = (rosterID) => {
+        try {
+            return renderManagerNames(leagueTeamManagers, rosterID, year);
+        } catch(e) {
+            return '';
+        }
+    };
+
     const digestStarters = (x, p) => {
         home = matchup[0];
         away = matchup[1];
         home.manager = getTeamFromTeamManagers(leagueTeamManagers, home.roster_id, year);
         away.manager = getTeamFromTeamManagers(leagueTeamManagers, away.roster_id, year);
+        homeManagers = managerNamesFor(home.roster_id);
+        awayManagers = managerNamesFor(away.roster_id);
         const homeStarters = matchupWeek ? home.starters[matchupWeek] : home.starters;
         const awayStarters = matchupWeek ? away.starters[matchupWeek] : away.starters;
         const homePoints = matchupWeek ? home.points[matchupWeek] : home.points;
@@ -185,6 +198,14 @@
         word-break: break-word;
         color: #fff;
         font-style: italic;
+    }
+
+    .managerName {
+        display: block;
+        font-size: 0.75em;
+        font-style: normal;
+        opacity: 0.75;
+        margin-top: 2px;
     }
 
 	.avatar {
@@ -484,13 +505,13 @@
     <div class="header" onclick={() => expandClose()} bind:this={el} >
         <div class="opponent home{winning == "home" ? " homeGlow" : ""}">
             <img class="avatar" src={home.manager.avatar} alt="home team avatar" />
-            <div class="name">{home.manager.name}</div>
+            <div class="name">{home.manager.name}{#if homeManagers && homeManagers != home.manager.name}<span class="managerName">{homeManagers}</span>{/if}</div>
             <div class="totalPoints totalPointsR">{round(homePointsTotal)}<div class="totalProjection">{round(homeProjectionTotal)}</div></div>
         </div>
         <img class="divider" src="/{winning}Divider.jpg" alt="divider" />
         <div class="opponent away{winning == "away" ? " awayGlow" : ""}">
             <div class="totalPoints totalPointsL">{round(awayPointsTotal)}<div class="totalProjection">{round(awayProjectionTotal)}</div></div>
-            <div class="name" >{away.manager.name}</div>
+            <div class="name" >{away.manager.name}{#if awayManagers && awayManagers != away.manager.name}<span class="managerName">{awayManagers}</span>{/if}</div>
             <img class="avatar" src={away.manager.avatar} alt="away team avatar" />
         </div>
     </div>
