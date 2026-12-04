@@ -2795,27 +2795,27 @@
      "rosterID": 1,
      "managerID": "498380207300800512",
      "team": "alexmitrey",
-     "total": 85440,
+     "total": 85334,
      "players": 73050,
      "starters": 58676,
      "QB": 7937,
      "RB": 8664,
      "WR": 26808,
      "TE": 8742,
-     "picks": 12390
+     "picks": 12284
     },
     {
      "rosterID": 2,
      "managerID": "728435098600460288",
      "team": "mitrey4",
-     "total": 65386,
+     "total": 65400,
      "players": 39010,
      "starters": 32640,
      "QB": 8315,
      "RB": 11481,
      "WR": 6333,
      "TE": 4577,
-     "picks": 26376
+     "picks": 26390
     },
     {
      "rosterID": 3,
@@ -2834,27 +2834,27 @@
      "rosterID": 4,
      "managerID": "858815632513306624",
      "team": "GavSmith",
-     "total": 50821,
+     "total": 50812,
      "players": 39787,
      "starters": 34197,
      "QB": 12256,
      "RB": 5202,
      "WR": 12090,
      "TE": 2844,
-     "picks": 11034
+     "picks": 11025
     },
     {
      "rosterID": 5,
      "managerID": "845083238627147776",
      "team": "hankhoffman",
-     "total": 55751,
+     "total": 55964,
      "players": 42689,
      "starters": 37614,
      "QB": 5994,
      "RB": 13407,
      "WR": 9737,
      "TE": 4352,
-     "picks": 13062
+     "picks": 13275
     },
     {
      "rosterID": 6,
@@ -2873,53 +2873,53 @@
      "rosterID": 7,
      "managerID": "860644465365331968",
      "team": "ZackKoehler",
-     "total": 58463,
+     "total": 58459,
      "players": 35599,
      "starters": 34651,
      "QB": 13523,
      "RB": 9573,
      "WR": 7383,
      "TE": 2244,
-     "picks": 22864
+     "picks": 22860
     },
     {
      "rosterID": 8,
      "managerID": "862129354753286144",
      "team": "mattshmukler",
-     "total": 86792,
+     "total": 86799,
      "players": 68048,
      "starters": 54358,
      "QB": 12756,
      "RB": 8335,
      "WR": 24060,
      "TE": 4640,
-     "picks": 18744
+     "picks": 18751
     },
     {
      "rosterID": 9,
      "managerID": "865092832090820608",
      "team": "Rohanshome",
-     "total": 70238,
+     "total": 70229,
      "players": 52265,
      "starters": 43300,
      "QB": 13639,
      "RB": 9355,
      "WR": 13641,
      "TE": 3214,
-     "picks": 17973
+     "picks": 17964
     },
     {
      "rosterID": 10,
      "managerID": "917615603312521216",
      "team": "mkuryla",
-     "total": 70888,
+     "total": 70782,
      "players": 52237,
      "starters": 41831,
      "QB": 9962,
      "RB": 5839,
      "WR": 19216,
      "TE": 3204,
-     "picks": 18651
+     "picks": 18545
     },
     {
      "rosterID": 11,
@@ -3300,14 +3300,14 @@
      "rosterID": 2,
      "managerID": "728435098600460288",
      "team": "mitrey4",
-     "total": 62642,
+     "total": 62679,
      "players": 34957,
      "starters": 29982,
      "QB": 7949,
      "RB": 10001,
      "WR": 5133,
      "TE": 3853,
-     "picks": 27685
+     "picks": 27722
     },
     {
      "rosterID": 3,
@@ -3339,14 +3339,14 @@
      "rosterID": 5,
      "managerID": "845083238627147776",
      "team": "hankhoffman",
-     "total": 57112,
+     "total": 57538,
      "players": 45116,
      "starters": 38661,
      "QB": 5908,
      "RB": 13870,
      "WR": 10680,
      "TE": 3983,
-     "picks": 11996
+     "picks": 12422
     },
     {
      "rosterID": 6,
@@ -3365,53 +3365,53 @@
      "rosterID": 7,
      "managerID": "860644465365331968",
      "team": "ZackKoehler",
-     "total": 56823,
+     "total": 56801,
      "players": 32466,
      "starters": 31674,
      "QB": 13384,
      "RB": 6511,
      "WR": 8029,
      "TE": 2546,
-     "picks": 24357
+     "picks": 24335
     },
     {
      "rosterID": 8,
      "managerID": "862129354753286144",
      "team": "mattshmukler",
-     "total": 86667,
+     "total": 86689,
      "players": 70809,
      "starters": 55038,
      "QB": 14410,
      "RB": 8669,
      "WR": 22959,
      "TE": 4929,
-     "picks": 15858
+     "picks": 15880
     },
     {
      "rosterID": 9,
      "managerID": "865092832090820608",
      "team": "Rohanshome",
-     "total": 72443,
+     "total": 72406,
      "players": 54406,
      "starters": 44493,
      "QB": 14994,
      "RB": 8893,
      "WR": 13682,
      "TE": 3924,
-     "picks": 18037
+     "picks": 18000
     },
     {
      "rosterID": 10,
      "managerID": "917615603312521216",
      "team": "mkuryla",
-     "total": 74063,
+     "total": 73637,
      "players": 57449,
      "starters": 46158,
      "QB": 10820,
      "RB": 8180,
      "WR": 20361,
      "TE": 3157,
-     "picks": 16614
+     "picks": 16188
     },
     {
      "rosterID": 11,
@@ -3464,14 +3464,14 @@
      "rosterID": 2,
      "managerID": "728435098600460288",
      "team": "mitrey4",
-     "total": 61366,
+     "total": 61410,
      "players": 33792,
      "starters": 28650,
      "QB": 7682,
      "RB": 8957,
      "WR": 5295,
      "TE": 3762,
-     "picks": 27574
+     "picks": 27618
     },
     {
      "rosterID": 3,
@@ -3503,14 +3503,14 @@
      "rosterID": 5,
      "managerID": "845083238627147776",
      "team": "hankhoffman",
-     "total": 56770,
+     "total": 57297,
      "players": 47144,
      "starters": 39530,
      "QB": 6690,
      "RB": 14250,
      "WR": 11080,
      "TE": 4163,
-     "picks": 9626
+     "picks": 10153
     },
     {
      "rosterID": 6,
@@ -3529,53 +3529,53 @@
      "rosterID": 7,
      "managerID": "860644465365331968",
      "team": "ZackKoehler",
-     "total": 56251,
+     "total": 56230,
      "players": 32344,
      "starters": 31644,
      "QB": 13148,
      "RB": 6679,
      "WR": 8264,
      "TE": 2129,
-     "picks": 23907
+     "picks": 23886
     },
     {
      "rosterID": 8,
      "managerID": "862129354753286144",
      "team": "mattshmukler",
-     "total": 85196,
+     "total": 85218,
      "players": 69652,
      "starters": 55558,
      "QB": 15279,
      "RB": 8340,
      "WR": 22901,
      "TE": 4965,
-     "picks": 15544
+     "picks": 15566
     },
     {
      "rosterID": 9,
      "managerID": "865092832090820608",
      "team": "Rohanshome",
-     "total": 71199,
+     "total": 71155,
      "players": 53420,
      "starters": 44095,
      "QB": 15846,
      "RB": 8293,
      "WR": 13345,
      "TE": 3750,
-     "picks": 17779
+     "picks": 17735
     },
     {
      "rosterID": 10,
      "managerID": "917615603312521216",
      "team": "mkuryla",
-     "total": 72576,
+     "total": 72049,
      "players": 56143,
      "starters": 45317,
      "QB": 10708,
      "RB": 7611,
      "WR": 20564,
      "TE": 3110,
-     "picks": 16433
+     "picks": 15906
     },
     {
      "rosterID": 11,
