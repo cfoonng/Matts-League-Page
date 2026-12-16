@@ -2287,6 +2287,169 @@
      "wk17": 99.74
     }
    ]
+  },
+  {
+   "week": 15,
+   "label": "Week 15",
+   "fileDate": "2026-12-16",
+   "teams": [
+    {
+     "rosterID": 3,
+     "managerID": "754104967010373632",
+     "team": "mattsuey68",
+     "score": 171.7,
+     "rank": 1,
+     "projAvg": 171.7,
+     "ou": 0.0,
+     "ouWeight": 0.0,
+     "wk15": 170.91,
+     "wk16": 166.14,
+     "wk17": 178.04
+    },
+    {
+     "rosterID": 1,
+     "managerID": "498380207300800512",
+     "team": "alexmitrey",
+     "score": 169.39,
+     "rank": 2,
+     "projAvg": 169.39,
+     "ou": 0.0,
+     "ouWeight": 0.0,
+     "wk15": 169.54,
+     "wk16": 170.09,
+     "wk17": 168.55
+    },
+    {
+     "rosterID": 8,
+     "managerID": "862129354753286144",
+     "team": "mattshmukler",
+     "score": 169.15,
+     "rank": 3,
+     "projAvg": 169.15,
+     "ou": 0.0,
+     "ouWeight": 0.0,
+     "wk15": 176.13,
+     "wk16": 162.37,
+     "wk17": 168.94
+    },
+    {
+     "rosterID": 6,
+     "managerID": "741071818336657408",
+     "team": "TheExchange",
+     "score": 154.32,
+     "rank": 4,
+     "projAvg": 154.32,
+     "ou": 0.0,
+     "ouWeight": 0.0,
+     "wk15": 145.63,
+     "wk16": 157.58,
+     "wk17": 159.76
+    },
+    {
+     "rosterID": 5,
+     "managerID": "845083238627147776",
+     "team": "hankhoffman",
+     "score": 143.69,
+     "rank": 5,
+     "projAvg": 143.69,
+     "ou": 0.0,
+     "ouWeight": 0.0,
+     "wk15": 140.12,
+     "wk16": 146.3,
+     "wk17": 144.64
+    },
+    {
+     "rosterID": 7,
+     "managerID": "860644465365331968",
+     "team": "ZackKoehler",
+     "score": 122.78,
+     "rank": 6,
+     "projAvg": 122.78,
+     "ou": 0.0,
+     "ouWeight": 0.0,
+     "wk15": 125.56,
+     "wk16": 119.8,
+     "wk17": 122.99
+    },
+    {
+     "rosterID": 10,
+     "managerID": "917615603312521216",
+     "team": "mkuryla",
+     "score": 154.32,
+     "rank": 7,
+     "projAvg": 154.32,
+     "ou": 0.0,
+     "ouWeight": 0.0,
+     "wk15": 150.86,
+     "wk16": 153.42,
+     "wk17": 158.69
+    },
+    {
+     "rosterID": 9,
+     "managerID": "865092832090820608",
+     "team": "Rohanshome",
+     "score": 136.05,
+     "rank": 8,
+     "projAvg": 136.05,
+     "ou": 0.0,
+     "ouWeight": 0.0,
+     "wk15": 136.38,
+     "wk16": 134.25,
+     "wk17": 137.53
+    },
+    {
+     "rosterID": 11,
+     "managerID": "1099114871574077440",
+     "team": "MarioNap",
+     "score": 106.97,
+     "rank": 9,
+     "projAvg": 106.97,
+     "ou": 0.0,
+     "ouWeight": 0.0,
+     "wk15": 102.05,
+     "wk16": 108.01,
+     "wk17": 110.84
+    },
+    {
+     "rosterID": 4,
+     "managerID": "858815632513306624",
+     "team": "GavSmith",
+     "score": 132.34,
+     "rank": 10,
+     "projAvg": 132.34,
+     "ou": 0.0,
+     "ouWeight": 0.0,
+     "wk15": 122.08,
+     "wk16": 135.91,
+     "wk17": 139.04
+    },
+    {
+     "rosterID": 2,
+     "managerID": "728435098600460288",
+     "team": "mitrey4",
+     "score": 116.72,
+     "rank": 11,
+     "projAvg": 116.72,
+     "ou": 0.0,
+     "ouWeight": 0.0,
+     "wk15": 110.32,
+     "wk16": 123.07,
+     "wk17": 116.78
+    },
+    {
+     "rosterID": 12,
+     "managerID": "1051291222414979072",
+     "team": "GatorChomp13",
+     "score": 83.96,
+     "rank": 12,
+     "projAvg": 83.96,
+     "ou": 0.0,
+     "ouWeight": 0.0,
+     "wk15": 80.18,
+     "wk16": 85.93,
+     "wk17": 85.77
+    }
+   ]
   }
  ]
 }

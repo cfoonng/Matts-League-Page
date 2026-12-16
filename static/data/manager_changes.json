@@ -3,42 +3,42 @@
   {
    "managerID": "741071818336657408",
    "team": "TheExchange",
-   "changes": 167
+   "changes": 171
   },
   {
    "managerID": "858815632513306624",
    "team": "GavSmith",
-   "changes": 167
+   "changes": 170
   },
   {
    "managerID": "498380207300800512",
    "team": "alexmitrey",
-   "changes": 160
+   "changes": 161
   },
   {
    "managerID": "845083238627147776",
    "team": "hankhoffman",
-   "changes": 159
-  },
-  {
-   "managerID": "862129354753286144",
-   "team": "mattshmukler",
-   "changes": 149
+   "changes": 161
   },
   {
    "managerID": "754104967010373632",
    "team": "mattsuey68",
-   "changes": 148
+   "changes": 152
+  },
+  {
+   "managerID": "862129354753286144",
+   "team": "mattshmukler",
+   "changes": 150
   },
   {
    "managerID": "860644465365331968",
    "team": "ZackKoehler",
-   "changes": 143
+   "changes": 145
   },
   {
    "managerID": "728435098600460288",
    "team": "mitrey4",
-   "changes": 140
+   "changes": 144
   },
   {
    "managerID": "865092832090820608",
@@ -48,17 +48,17 @@
   {
    "managerID": "917615603312521216",
    "team": "mkuryla",
-   "changes": 112
+   "changes": 113
   },
   {
    "managerID": "1051291222414979072",
    "team": "GatorChomp13",
-   "changes": 102
+   "changes": 105
   },
   {
    "managerID": "1099114871574077440",
    "team": "MarioNap",
-   "changes": 88
+   "changes": 89
   },
   {
    "managerID": "867488840972124160",
@@ -329,52 +329,52 @@
    {
     "managerID": "1051291222414979072",
     "team": "GatorChomp13",
-    "changes": 28
+    "changes": 31
    },
    {
     "managerID": "1099114871574077440",
     "team": "MarioNap",
-    "changes": 24
+    "changes": 25
    },
    {
     "managerID": "498380207300800512",
     "team": "alexmitrey",
-    "changes": 28
+    "changes": 29
    },
    {
     "managerID": "728435098600460288",
     "team": "mitrey4",
-    "changes": 27
+    "changes": 31
    },
    {
     "managerID": "741071818336657408",
     "team": "TheExchange",
-    "changes": 33
+    "changes": 37
    },
    {
     "managerID": "754104967010373632",
     "team": "mattsuey68",
-    "changes": 27
+    "changes": 31
    },
    {
     "managerID": "845083238627147776",
     "team": "hankhoffman",
-    "changes": 27
+    "changes": 29
    },
    {
     "managerID": "858815632513306624",
     "team": "GavSmith",
-    "changes": 34
+    "changes": 37
    },
    {
     "managerID": "860644465365331968",
     "team": "ZackKoehler",
-    "changes": 22
+    "changes": 24
    },
    {
     "managerID": "862129354753286144",
     "team": "mattshmukler",
-    "changes": 29
+    "changes": 30
    },
    {
     "managerID": "865092832090820608",
@@ -384,7 +384,7 @@
    {
     "managerID": "917615603312521216",
     "team": "mkuryla",
-    "changes": 26
+    "changes": 27
    }
   ]
  }
