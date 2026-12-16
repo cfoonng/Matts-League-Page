@@ -5,8 +5,11 @@
     // view: 'rank' (1 at the top) or 'score'
     // valueName / decimals: how the value reads in the hover box ("Score 152.40", "Team 4,763")
     // scoreHeight: height of the chart when view is 'score'
-    // weeks may carry a `section` (e.g. months / preseason / season / playoffs): where it changes,
-    // the x axis leaves an extra half step of space between the two points
+    // weeks may also carry:
+    //   section - group name (e.g. Offseason / Preseason / Regular Season): the x axis leaves extra
+    //             space where it changes and gets a second row of labels naming each group
+    //   tick    - short label for the upper row (e.g. "Jan", "3"); defaults to the week's label
+    //   marker  - dot shape: 'circle' (default), 'square' or 'triangle-down'
     let { weeks = [], view = 'rank', nameFor = (t) => t.team || '',
           valueName = 'Score', decimals = 2, scoreHeight = 480 } = $props();
 
@@ -27,9 +30,11 @@
     // the Power Score view is a bit taller so the scores have more room
     const W = 640;
     let H = $derived(view == 'score' ? scoreHeight : 400);
-    const PAD = { left: 52, right: 96, top: 18, bottom: 34 };
+    const PAD = { left: 52, right: 96, top: 18 };
     const plotW = W - PAD.left - PAD.right;
-    let plotH = $derived(H - PAD.top - PAD.bottom);
+    let hasSections = $derived(weeks.some(w => w.section != null));
+    let padBottom = $derived(hasSections ? 52 : 34);          // room for the second row of labels
+    let plotH = $derived(H - PAD.top - padBottom);
 
     let hovered = $state(null);      // {rosterID, ix} of the dot being pointed at
     let pinned = $state(null);       // rosterID kept highlighted by a tap/click
@@ -59,7 +64,7 @@
         const unit = niceStep((hi - lo + 2 * pad) / 10);                 // round the ends sensibly
         return [Math.floor((lo - pad) / unit) * unit, Math.ceil((hi + pad) / unit) * unit];
     });
-    const SECTION_GAP = 0.5;   // extra space between sections, as a share of the normal step
+    const SECTION_GAP = 1;     // extra space between sections, as a share of the normal step (gap = 2 steps)
     let xPos = $derived.by(() => {
         const pos = [];
         weeks.forEach((w, i) => {
@@ -112,7 +117,7 @@
         for(let i = 1; i < labels.length; i++) {
             if(labels[i].y - labels[i - 1].y < GAP) labels[i].y = labels[i - 1].y + GAP;
         }
-        const overflow = labels.length ? labels[labels.length - 1].y - (H - PAD.bottom) : 0;
+        const overflow = labels.length ? labels[labels.length - 1].y - (H - padBottom) : 0;
         if(overflow > 0) labels.forEach(l => l.y -= overflow);
         return labels;
     });
@@ -138,7 +143,25 @@
     });
 
     const togglePin = (rosterID) => pinned = pinned == rosterID ? null : rosterID;
-    const shortLabel = (w) => w.label == 'Final' ? 'Final' : w.label.replace('Week ', 'Wk ');
+    const shortLabel = (w) => w.tick ?? (w.label == 'Final' ? 'Final' : w.label.replace('Week ', 'Wk '));
+
+    // second axis row: one label per run of points in the same section, centered under the run
+    let sectionSpans = $derived.by(() => {
+        const spans = [];
+        weeks.forEach((w, ix) => {
+            const last = spans[spans.length - 1];
+            if(last && last.section == w.section) last.end = ix;
+            else spans.push({section: w.section, start: ix, end: ix});
+        });
+        return spans.filter(sp => sp.section != null);
+    });
+
+    // dot shapes (r = circle radius; the others are sized to look about as big)
+    const squareAt = (p, r) => ({x: p.cx - r * 0.9, y: p.cy - r * 0.9, size: r * 1.8});
+    const triangleAt = (p, r) => {
+        const k = r * 1.25;
+        return `${p.cx - k},${p.cy - k * 0.7} ${p.cx + k},${p.cy - k * 0.7} ${p.cx},${p.cy + k * 0.95}`;
+    };
 </script>
 
 <style>
@@ -187,6 +210,19 @@
 
     .faded {
         opacity: 0.15;
+    }
+
+    .sectionRule {
+        stroke: #999;
+        stroke-width: 1;
+    }
+
+    .axis text.tick {
+        font-size: 9px;        /* many points: keep "Jan", "Feb", ... from running into each other */
+    }
+
+    .axis text.sectionLabel {
+        font-weight: 600;
     }
 
     .dot {
@@ -243,9 +279,15 @@
                     <text x={PAD.left - 8} y={y(t) + 4} text-anchor="end">{view == 'rank' ? t : Math.round(t).toLocaleString()}</text>
                 {/each}
                 {#each weeks as w, ix}
-                    {#if weeks.length <= 10 || ix % 2 == 0 || ix == weeks.length - 1}
-                        <text x={x(ix)} y={H - PAD.bottom + 18} text-anchor="middle">{shortLabel(w)}</text>
+                    {#if weeks.length <= (hasSections ? 32 : 10) || ix % 2 == 0 || ix == weeks.length - 1}
+                        <text class:tick={hasSections} x={x(ix)} y={H - padBottom + 18} text-anchor="middle">{shortLabel(w)}</text>
                     {/if}
+                {/each}
+                {#each sectionSpans as sp}
+                    <line class="sectionRule" x1={x(sp.start) - 4} x2={x(sp.end) + 4}
+                        y1={H - padBottom + 25} y2={H - padBottom + 25} />
+                    <text class="sectionLabel" x={(x(sp.start) + x(sp.end)) / 2} y={H - padBottom + 40}
+                        text-anchor="middle">{sp.section}</text>
                 {/each}
             </g>
 
@@ -262,11 +304,27 @@
                             d={pathFor(s.points.slice(-2))} stroke={s.color} />
                     {/if}
                     {#each s.points as p}
-                        <circle class="dot" class:faded={dim(s.rosterID)}
-                            cx={p.cx} cy={p.cy} r={active == s.rosterID ? 5 : 3.5} fill={s.color}
-                            onmouseenter={() => hovered = {rosterID: s.rosterID, ix: p.ix}}
-                            onmouseleave={() => hovered = null}
-                            role="presentation" />
+                        {@const r = active == s.rosterID ? 5 : 3.5}
+                        {#if p.week.marker == 'square'}
+                            {@const sq = squareAt(p, r)}
+                            <rect class="dot" class:faded={dim(s.rosterID)}
+                                x={sq.x} y={sq.y} width={sq.size} height={sq.size} fill={s.color}
+                                onmouseenter={() => hovered = {rosterID: s.rosterID, ix: p.ix}}
+                                onmouseleave={() => hovered = null}
+                                role="presentation" />
+                        {:else if p.week.marker == 'triangle-down'}
+                            <polygon class="dot" class:faded={dim(s.rosterID)}
+                                points={triangleAt(p, r)} fill={s.color}
+                                onmouseenter={() => hovered = {rosterID: s.rosterID, ix: p.ix}}
+                                onmouseleave={() => hovered = null}
+                                role="presentation" />
+                        {:else}
+                            <circle class="dot" class:faded={dim(s.rosterID)}
+                                cx={p.cx} cy={p.cy} r={r} fill={s.color}
+                                onmouseenter={() => hovered = {rosterID: s.rosterID, ix: p.ix}}
+                                onmouseleave={() => hovered = null}
+                                role="presentation" />
+                        {/if}
                     {/each}
                 </g>
             {/each}
