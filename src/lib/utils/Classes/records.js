@@ -53,6 +53,7 @@ Records.prototype.confirmManagerRecord = function(managerID) {
             pOGames: 0,
             byes: 0,
             playoffAppearances: 0,
+            games: 0,
         }
     }
 }
@@ -87,7 +88,9 @@ Records.prototype.confirmRosterRecord = function(rosterID) {
  * @param {number} recordsData.pOGames
  * @param {number} recordsData.byes
  */
-Records.prototype.updateManagerRecord = function(managers, {rosterID, year, wins, losses, ties, fptsPerGame, fptsFor, fptsAgainst, potentialPoints, pOGames, byes}) {
+Records.prototype.updateManagerRecord = function(managers, {rosterID, year, wins, losses, ties, fptsPerGame, fptsFor, fptsAgainst, potentialPoints, pOGames, byes, games}) {
+    // games played (differs from wins + losses + ties in seasons with a game against the median)
+    if(games == null) games = wins + losses + ties;
     // check that a roster record has already been started for a given roster ID
     for(const managerID of managers) {
         this.confirmManagerRecord(managerID);
@@ -102,6 +105,7 @@ Records.prototype.updateManagerRecord = function(managers, {rosterID, year, wins
         this.leagueManagerRecords[managerID].pOGames += pOGames;
         this.leagueManagerRecords[managerID].byes += byes;
         this.leagueManagerRecords[managerID].playoffAppearances ++;
+        this.leagueManagerRecords[managerID].games = (this.leagueManagerRecords[managerID].games || 0) + games;
     }
     
     this.confirmRosterRecord(rosterID);
@@ -116,6 +120,7 @@ Records.prototype.updateManagerRecord = function(managers, {rosterID, year, wins
         potentialPoints,
         pOGames,
         byes,
+        games,
         rosterID,
         year,
     });
@@ -233,7 +238,7 @@ Records.prototype.addSeasonWeekRecord = function(entry) {
     const seasonMaxPF = [];
     for(const rosterID in this.leagueRosterRecords) {
         for(const season of this.leagueRosterRecords[rosterID].years) {
-            const games = season.wins + season.losses + season.ties;
+            const games = season.games ?? (season.wins + season.losses + season.ties);
             if(!season.potentialPoints || !games) continue;
             seasonMaxPF.push({
                 rosterID: season.rosterID,
