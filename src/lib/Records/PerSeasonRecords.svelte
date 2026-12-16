@@ -90,7 +90,7 @@
                 yearsObj[season.year].lineupIQs.push(lineupIQ)
 
                 // season MaxPF (best possible lineup every week)
-                const games = season.wins + season.ties + season.losses;
+                const games = season.games ?? (season.wins + season.ties + season.losses);
                 if(season.potentialPoints && games > 0) {
                     yearsObj[season.year].seasonMaxPF.push({
                         rosterID,
