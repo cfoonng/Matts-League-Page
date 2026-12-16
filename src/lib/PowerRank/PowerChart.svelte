@@ -5,6 +5,8 @@
     // view: 'rank' (1 at the top) or 'score'
     // valueName / decimals: how the value reads in the hover box ("Score 152.40", "Team 4,763")
     // scoreHeight: height of the chart when view is 'score'
+    // weeks may carry a `section` (e.g. months / preseason / season / playoffs): where it changes,
+    // the x axis leaves an extra half step of space between the two points
     let { weeks = [], view = 'rank', nameFor = (t) => t.team || '',
           valueName = 'Score', decimals = 2, scoreHeight = 480 } = $props();
 
@@ -57,7 +59,17 @@
         const unit = niceStep((hi - lo + 2 * pad) / 10);                 // round the ends sensibly
         return [Math.floor((lo - pad) / unit) * unit, Math.ceil((hi + pad) / unit) * unit];
     });
-    const x = (ix) => PAD.left + (weeks.length <= 1 ? plotW / 2 : (ix / (weeks.length - 1)) * plotW);
+    const SECTION_GAP = 0.5;   // extra space between sections, as a share of the normal step
+    let xPos = $derived.by(() => {
+        const pos = [];
+        weeks.forEach((w, i) => {
+            if(i == 0) return pos.push(0);
+            const gap = w.section != null && weeks[i - 1].section != null && w.section != weeks[i - 1].section;
+            pos.push(pos[i - 1] + 1 + (gap ? SECTION_GAP : 0));
+        });
+        return pos;
+    });
+    const x = (ix) => PAD.left + (weeks.length <= 1 ? plotW / 2 : (xPos[ix] / xPos[xPos.length - 1]) * plotW);
     const y = (v) => {
         const [lo, hi] = yDomain;
         const frac = (v - lo) / (hi - lo || 1);
