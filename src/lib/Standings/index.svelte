@@ -13,7 +13,8 @@
     const sortOrder = ["fptsAgainst", "divisionTies", "divisionWins", "fpts", "ties", "wins"];
 
     // Column order from left to right
-    const columnOrder = [{name: "W", field: "wins"}, {name: "T", field: "ties"}, {name: "L", field: "losses"}, {name: "Div W", field: "divisionWins"}, {name: "Div T", field: "divisionTies"}, {name: "Div L", field: "divisionLosses"}, {name: "FPTS", field: "fpts"}, {name: "FPTS Against", field: "fptsAgainst"}, {name: "Streak", field: "streak"}]
+    // (leagues with a game against the median swap W/T/L for head-to-head and vs median columns below)
+    let columnOrder = [{name: "W", field: "wins"}, {name: "T", field: "ties"}, {name: "L", field: "losses"}, {name: "Div W", field: "divisionWins"}, {name: "Div T", field: "divisionTies"}, {name: "Div L", field: "divisionLosses"}, {name: "FPTS", field: "fpts"}, {name: "FPTS Against", field: "fptsAgainst"}, {name: "Streak", field: "streak"}]
 
     let loading = true;
     let preseason = false;
@@ -30,6 +31,15 @@
         year = yearData;
 
         let finalStandings = Object.keys(standingsInfo).map((key) => standingsInfo[key]);
+
+        // game against the median: show the two records separately (sorting still uses the combined record)
+        if(finalStandings.some(s => s.medWins != null)) {
+            columnOrder = [
+                {name: "H2H W", field: "h2hWins"}, {name: "H2H T", field: "h2hTies"}, {name: "H2H L", field: "h2hLosses"},
+                {name: "Med W", field: "medWins"}, {name: "Med T", field: "medTies"}, {name: "Med L", field: "medLosses"},
+                ...columnOrder.filter(c => !['wins', 'ties', 'losses'].includes(c.field)),
+            ];
+        }
 
         for(const sortType of sortOrder) {
             if(!finalStandings[0][sortType] && finalStandings[0][sortType] != 0) {
