@@ -7,6 +7,7 @@
     import DataTable, { Head, Body, Row, Cell } from '@smui/data-table';
     import LinearProgress from '@smui/linear-progress';
     import { getLeagueRosters, getLeagueTeamManagers, getLeagueData, getNflState, waitForAll } from '$lib/utils/helper';
+    import { getMedianRecords, recordText } from '$lib/utils/helperFunctions/medianRecords';
     import { gotoManager } from '$lib/utils/helperFunctions/universalFunctions';
     import PowerChart from './PowerChart.svelte';
 
@@ -22,6 +23,7 @@
     let leagueData = $state(null);
     let nflState = $state(null);
     let loadError = $state(false);
+    let medianRecords = $state(null);   // head-to-head / vs median split (median leagues only)
 
     $effect(() => {
         waitForAll(
@@ -41,6 +43,8 @@
                 nflState = state;
             })
             .catch(() => loadError = true);
+        // game against the median: records shown as "9-4 (8-5 med)"
+        getMedianRecords().then(r => medianRecords = r).catch(() => {});
     });
 
     // the week being ranked right now (going into that week's games): 1 before the season,
@@ -82,7 +86,7 @@
     // live record from Sleeper
     const recordFor = (row) => {
         const s = rostersData?.rosters?.[row.rosterID]?.settings;
-        return s ? `${s.wins || 0}-${s.losses || 0}${s.ties ? `-${s.ties}` : ''}` : '';
+        return s ? recordText(s, medianRecords?.[row.rosterID]) : '';
     };
 
     const userFor = (row) => leagueTeamManagers?.users?.[row.managerID];
