@@ -5,7 +5,7 @@
     import Button, { Group, Label } from '@smui/button';
     import DataTable, { Head, Body, Row, Cell } from '@smui/data-table';
     import LinearProgress from '@smui/linear-progress';
-    import { getLeagueRosters, getLeagueTeamManagers, getLeagueData, waitForAll } from '$lib/utils/helper';
+    import { getLeagueRosters, getLeagueTeamManagers, waitForAll } from '$lib/utils/helper';
     import { getMedianRecords, recordText } from '$lib/utils/helperFunctions/medianRecords';
     import { gotoManager } from '$lib/utils/helperFunctions/universalFunctions';
     import PowerChart from '$lib/PowerRank/PowerChart.svelte';
@@ -119,22 +119,19 @@
     // ---- history chart: the selected column over the season (Record shows Team) ----
     let chartKey = $derived(sortKey == 'record' ? 'total' : sortKey);
     let chartLabel = $derived((COLUMNS.find(([k]) => k == chartKey) || [, 'Team'])[1]);
-    // chart sections (a gap is left between them): months, preseason, regular season, playoffs
-    let playoffStart = $state(15);
-    $effect(() => {
-        getLeagueData().then(l => playoffStart = parseInt(l?.settings?.playoff_week_start) || 15).catch(() => {});
-    });
+    // chart sections (a gap and a label under the axis for each): offseason months, preseason, season.
+    // Upper axis row: the month, or the preseason / regular season week number.
     const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-    const sectionOf = (label) => {
-        const base = String(label || '').split(" '")[0];          // drop an older season's " '26"
-        if(MONTHS.includes(base)) return 'months';
-        if(base.startsWith('Pre')) return 'preseason';
-        const wk = parseInt(base.replace(/\D+/g, ''));
-        return wk >= playoffStart ? 'playoffs' : 'season';
+    const MARKERS = {'Offseason': 'triangle-down', 'Preseason': 'square', 'Regular Season': 'circle'};
+    const axisInfo = (label) => {
+        const [base, year] = String(label || '').split(" '");    // an older season's points end in " '26"
+        const section = MONTHS.includes(base) ? 'Offseason' : base.startsWith('Pre') ? 'Preseason' : 'Regular Season';
+        const tick = section == 'Offseason' ? base : base.replace(/\D+/g, '');
+        return {section: year ? `${section} '${year}` : section, tick, marker: MARKERS[section]};
     };
     let chartPoints = $derived((valueData?.history || []).map(p => ({
         label: p.label,
-        section: sectionOf(p.label),
+        ...axisInfo(p.label),
         week: p.week,
         teams: p.teams.map(t => ({rosterID: t.rosterID, managerID: t.managerID, score: t[chartKey]})),
     })));
