@@ -2,7 +2,11 @@
     import {round} from '$lib/utils/helper'
 	import { getTeamFromTeamManagers, renderManagerNames } from '$lib/utils/helperFunctions/universalFunctions';
 
-    export let matchup, players, active, ix, displayWeek, expandOverride=false, matchupWeek, leagueTeamManagers, year;
+    export let matchup, players, active, ix, displayWeek, expandOverride=false, matchupWeek, leagueTeamManagers, year, median = null;
+
+    // result against the week's median score (median leagues only): "W vs median (112.4)"
+    const medianLine = (total, med) => med == null ? '' :
+        `${total > med ? 'W' : total < med ? 'L' : 'T'} vs median (${Math.round(med * 10) / 10})`;
 
     let home = matchup[0];
     let away = matchup[1];
@@ -198,6 +202,15 @@
         word-break: break-word;
         color: #fff;
         font-style: italic;
+    }
+
+    .medianLine {
+        display: block;
+        font-size: 0.7em;
+        font-style: normal;
+        font-weight: 600;
+        opacity: 0.85;
+        margin-top: 2px;
     }
 
     .managerName {
@@ -505,13 +518,13 @@
     <div class="header" onclick={() => expandClose()} bind:this={el} >
         <div class="opponent home{winning == "home" ? " homeGlow" : ""}">
             <img class="avatar" src={home.manager.avatar} alt="home team avatar" />
-            <div class="name">{home.manager.name}{#if homeManagers && homeManagers != home.manager.name}<span class="managerName">{homeManagers}</span>{/if}</div>
+            <div class="name">{home.manager.name}{#if homeManagers && homeManagers != home.manager.name}<span class="managerName">{homeManagers}</span>{/if}{#if median != null}<span class="medianLine">{medianLine(homePointsTotal, median)}</span>{/if}</div>
             <div class="totalPoints totalPointsR">{round(homePointsTotal)}<div class="totalProjection">{round(homeProjectionTotal)}</div></div>
         </div>
         <img class="divider" src="/{winning}Divider.jpg" alt="divider" />
         <div class="opponent away{winning == "away" ? " awayGlow" : ""}">
             <div class="totalPoints totalPointsL">{round(awayPointsTotal)}<div class="totalProjection">{round(awayProjectionTotal)}</div></div>
-            <div class="name" >{away.manager.name}{#if awayManagers && awayManagers != away.manager.name}<span class="managerName">{awayManagers}</span>{/if}</div>
+            <div class="name" >{away.manager.name}{#if awayManagers && awayManagers != away.manager.name}<span class="managerName">{awayManagers}</span>{/if}{#if median != null}<span class="medianLine">{medianLine(awayPointsTotal, median)}</span>{/if}</div>
             <img class="avatar" src={away.manager.avatar} alt="away team avatar" />
         </div>
     </div>

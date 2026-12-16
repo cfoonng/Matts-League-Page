@@ -3,12 +3,20 @@
     import Matchup from './Matchup.svelte'
     import { goto } from '$app/navigation';
     import { onMount } from 'svelte';
+    import { getLeagueData } from '$lib/utils/helper';
+    import { hasMedianGame, medianOf } from '$lib/utils/helperFunctions/medianRecords';
 
     export let queryWeek, players, matchupWeeks, year, week, regularSeasonLength, selection, leagueTeamManagers;
 
     let displayWeek = queryWeek * 1 || 1;
 
+    // game against the median (median leagues, regular season only): that week's median score
+    let medianGame = false;
+    let weekMedian = null;
+    const teamTotal = (team) => (team?.points || []).reduce((sum, p) => sum + (Number(p) || 0), 0);
+
     onMount(() => {
+        getLeagueData().then(league => medianGame = hasMedianGame(league)).catch(() => {});
         if(!queryWeek || queryWeek < 1) {
             queryWeek = week;
             displayWeek = queryWeek * 1;
@@ -40,6 +48,7 @@
         for (const key in allMatchups) {
             matchupArray.push(allMatchups[key]);
         }
+        weekMedian = medianOf(matchupArray.flat().filter(Boolean).map(teamTotal));
         rand = Math.random();
     }
 
@@ -119,6 +128,6 @@
         {/if}
     </div>
     {#each matchupArray as matchup, ix (rand * (ix + 1))}
-        <Matchup {ix} {matchup} {players} {displayWeek} bind:active={active} {leagueTeamManagers} />
+        <Matchup {ix} {matchup} {players} {displayWeek} bind:active={active} {leagueTeamManagers} median={medianGame && displayWeek <= regularSeasonLength ? weekMedian : null} />
     {/each}
 </div>
