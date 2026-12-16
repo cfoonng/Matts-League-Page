@@ -6,6 +6,7 @@ import { waitForAll } from './multiPromise';
 import { get } from 'svelte/store';
 import {standingsStore} from '$lib/stores';
 import { round } from './universalFunctions';
+import { getMedianRecords } from './medianRecords';
 
 export const getLeagueStandings = async () => {
 	if(get(standingsStore).standingsInfo) {
@@ -42,6 +43,19 @@ export const getLeagueStandings = async () => {
             divisionWins: divisions ? 0 : null,
             divisionLosses: divisions ? 0 : null,
             divisionTies: divisions ? 0 : null,
+        }
+    }
+
+    // leagues with a game against the median: split Sleeper's record into head-to-head and vs median
+    const medianRecords = await getMedianRecords().catch((err) => { console.error(err); return null; });
+    if(medianRecords) {
+        for(const rosterID in standings) {
+            const split = medianRecords[rosterID];
+            if(!split) continue;
+            Object.assign(standings[rosterID], {
+                h2hWins: split.h2h.w, h2hTies: split.h2h.t, h2hLosses: split.h2h.l,
+                medWins: split.median.w, medTies: split.median.t, medLosses: split.median.l,
+            });
         }
     }
 

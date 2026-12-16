@@ -143,8 +143,11 @@ const processRegularSeason = async ({rosters, leagueData, curSeason, week, regul
 		regularSeason.markIncompleteYear(year);
 	}
 
+	// leagues with a game against the median: Sleeper counts 2 results a week, so a season's
+	// games played is half its wins + losses + ties
+	const medianGame = Number(leagueData.settings.league_average_match) == 1;
 	for(const rosterID in rosters) {
-		analyzeRosters({year, roster: rosters[rosterID], regularSeason});
+		analyzeRosters({year, roster: rosters[rosterID], regularSeason, medianGame});
 	}
 
 	// loop through each week of the season
@@ -239,7 +242,7 @@ const processRegularSeason = async ({rosters, leagueData, curSeason, week, regul
  * @param {Object} rosterData.roster the roster being analyzed
  * @param {Records} rosterData.regularSeason the global regularSeason object that will be updated and returned
  */
-const analyzeRosters = ({year, roster, regularSeason}) => {
+const analyzeRosters = ({year, roster, regularSeason, medianGame = false}) => {
     // team name and logo are tied to the ownerID
     const rosterID = roster.roster_id;
 
@@ -250,7 +253,10 @@ const analyzeRosters = ({year, roster, regularSeason}) => {
 
 	// fptsFor and fptsPerGame are used for both rosterRecords and seasonLongPoints
 	const fptsFor = roster.settings.fpts + (roster.settings.fpts_decimal / 100);
-	const fptsPerGame = round(fptsFor / (roster.settings.wins + roster.settings.losses + roster.settings.ties));
+	// games actually played (the median game isn't a second game: it's the same week's score)
+	const results = roster.settings.wins + roster.settings.losses + roster.settings.ties;
+	const games = medianGame ? results / 2 : results;
+	const fptsPerGame = round(fptsFor / games);
 
 	const rosterRecords = {
 		wins:  roster.settings.wins,
@@ -260,6 +266,7 @@ const analyzeRosters = ({year, roster, regularSeason}) => {
 		fptsAgainst:  roster.settings.fpts_against + (roster.settings.fpts_against_decimal / 100),
 		fptsPerGame,
 		potentialPoints:  roster.settings.ppts + (roster.settings.ppts_decimal / 100),
+		games,
 		rosterID,
 		year,
 	}
