@@ -2496,11 +2496,24 @@
      "wk17": 167.12
     },
     {
+     "rosterID": 7,
+     "managerID": "860644465365331968",
+     "team": "ZackKoehler",
+     "score": 127.12,
+     "rank": 4,
+     "projAvg": 127.12,
+     "ou": 0.0,
+     "ouWeight": 0.0,
+     "wk15": 185.78,
+     "wk16": 129.27,
+     "wk17": 124.97
+    },
+    {
      "rosterID": 6,
      "managerID": "741071818336657408",
      "team": "TheExchange",
      "score": 160.36,
-     "rank": 4,
+     "rank": 5,
      "projAvg": 160.36,
      "ou": 0.0,
      "ouWeight": 0.0,
@@ -2513,26 +2526,13 @@
      "managerID": "845083238627147776",
      "team": "hankhoffman",
      "score": 143.99,
-     "rank": 5,
+     "rank": 6,
      "projAvg": 143.99,
      "ou": 0.0,
      "ouWeight": 0.0,
      "wk15": 184.04,
      "wk16": 140.56,
      "wk17": 147.42
-    },
-    {
-     "rosterID": 7,
-     "managerID": "860644465365331968",
-     "team": "ZackKoehler",
-     "score": 127.12,
-     "rank": 6,
-     "projAvg": 127.12,
-     "ou": 0.0,
-     "ouWeight": 0.0,
-     "wk15": 185.78,
-     "wk16": 129.27,
-     "wk17": 124.97
     },
     {
      "rosterID": 10,
